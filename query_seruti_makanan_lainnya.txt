@@ -1,0 +1,119 @@
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'padi-padian lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=5
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'umbi-umbian lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=11
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'udang dan hewan air segar lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=19
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'ikan diawetkan lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=22
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'udang dan hewan air diawetkan lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=25
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'daging lainnya diawetkan' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=32
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'hasil lain dari susu' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=43
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'sayur lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=56
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'kacang lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=60
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'hasil dari kacang lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=62
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'minyak dan kelapa lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=69
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'bahan minuman lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=75
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak, '' as id_art, triwulan,prop,kab,b41k1,'lainnya' as nama_komoditas, b41k3, b41k4 from MAK_B41 where B41K1=88
+union all
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak,	Triwulan,	Prop,	Kab,	id_art,	B41ARTK1 as b41k1,'makanan jadi lainnya' as nama_komoditas,	B41ARTK3 as b41k3,	B41ARTK4 as b41k4 from MAK_B41ART where B41ARTK1=113
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak,	Triwulan,	Prop,	Kab,	id_art,	B41ARTK1 as b41k1,'es lainnya' as nama_komoditas,	B41ARTK3 as b41k3,	B41ARTK4 as b41k4 from MAK_B41ART where B41ARTK1=120
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak,	Triwulan,	Prop,	Kab,	id_art,	B41ARTK1 as b41k1,'minuman keras' as nama_komoditas,	B41ARTK3 as b41k3,	B41ARTK4 as b41k4 from MAK_B41ART where B41ARTK1=121
+union ALL
+select CONCAT(
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 1, 4), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 5, 5), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 10, 2), '-',
+        SUBSTRING(CAST(id_mak AS VARCHAR(20)), 12, 1)
+    ) AS id_mak,	Triwulan,	Prop,	Kab,	id_art,	B41ARTK1 as b41k1,'rokok dan tembakau' as nama_komoditas,	B41ARTK3 as b41k3,	B41ARTK4 as b41k4 from MAK_B41ART where B41ARTK1=127
+
